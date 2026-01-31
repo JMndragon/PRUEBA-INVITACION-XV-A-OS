@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitación XV Años - Ashley</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="book" id="book">
+    
+    <div class="leaf" id="leaf1" onclick="openLeaf(1)">
+      <div class="page front cover">
+        <div class="paper-layer layer-back"></div>
+        <div class="paper-layer layer-middle"></div>
+        <div class="paper-layer layer-front"></div>
+        <img src="imgfloral.png" class="floral-decoration" alt="Decoración">
+        <div class="border">
+          <div class="ornament">✦ ✦ ✦</div>
+          <div class="medallion"><div class="silhouette"></div></div>
+          <h1 class="headline">MIS XV AÑOS</h1>
+          <h2 class="subhead">ASHLEY</h2>
+          <p class="issue">Edición Especial · MMXXVI</p>
+          <hr>
+          <p class="tagline">UNA CELEBRACIÓN INOLVIDABLE</p>
+        </div>
+      </div>
+      <div class="page back"></div>
+    </div>
+
+    <div class="leaf" id="leaf2" onclick="openLeaf(2)">
+      <div class="page front">
+        <div class="sheet-border" style="opacity: 1;">
+          <div class="hourglass"><img src="relojdearena.png" alt="Reloj"><span class="sand"></span></div>
+          <div class="calendar-pro">
+            <span class="day-name">SÁBADO</span>
+            <span class="day-number">24</span>
+            <span class="month">OCTUBRE</span>
+            <span class="year">2026</span>
+          </div>
+          <hr class="sheet-divider">
+          <div class="countdown">
+            <p class="countdown-title">FALTAN</p>
+            <div class="countdown-grid">
+              <div class="time-box"><span id="days">00</span><small>DÍAS</small></div>
+              <div class="time-box"><span id="hours">00</span><small>HORAS</small></div>
+              <div class="time-box"><span id="minutes">00</span><small>MIN</small></div>
+              <div class="time-box"><span id="seconds">00</span><small>SEG</small></div>
+            </div>
+          </div>
+          <hr class="sheet-divider">
+          <div class="location-pro">
+            <p class="location-title">LUGAR DEL EVENTO</p>
+            <div class="location-card">
+              <span class="location-name">SALÓN SANTA CECILIA</span>
+              <a href="https://maps.app.goo.gl/g9KKytNZHAtqGM6w7" class="location-btn">VER UBICACIÓN</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page back"></div>
+    </div>
+
+<div class="leaf" id="leaf3" onclick="openLeaf(3)">
+  <div class="page front">
+    <div class="sheet-border" style="opacity: 1;">
+      
+      <div class="calendar-pro" style="margin-top: 10px;">
+        <span class="day-name">DETALLES</span>
+      </div>
+
+      <hr class="sheet-divider">
+
+      <div class="location-pro" style="margin-top: 10px;">
+        <p class="location-title">MESA DE REGALOS</p>
+        <div class="location-card" style="padding: 15px;">
+          <span class="location-name">LIVERPOOL / AMAZON</span>
+          <p style="font-size: 0.75em; letter-spacing: 1px; color: #6a5a48; margin-bottom: 10px;">
+            Tu presencia es mi mayor regalo, pero si deseas obsequiarme algo, puedes hacerlo aquí:
+          </p>
+          <a href="#" class="location-btn">VER MESA</a>
+        </div>
+      </div>
+
+      <hr class="sheet-divider">
+
+      <div class="location-pro" style="margin-top: 10px;">
+        <p class="location-title">CÓDIGO DE VESTIMENTA</p>
+        <p style="font-family: 'Cinzel'; font-size: 0.9em; color: #3e3022;">FORMAL / GALA</p>
+        <p style="font-size: 0.7em; color: #7a6a58; letter-spacing: 1px;">(Respetuosamente: No blanco)</p>
+      </div>
+
+      <hr class="sheet-divider">
+
+      <div class="location-pro" style="margin-top: 10px;">
+        <a href="https://wa.me/+525514680809" class="location-btn" style="background: #3e3022; color: #fffdfa; width: 80%;">
+          CONFIRMAR ASISTENCIA
+        </a>
+      </div>
+
+    </div>
+  </div>
+  <div class="page back"></div>
+</div>
+
+  </div>
+</div>
+
+
+
+
+<audio id="bgMusic" preload="auto" loop>
+  <source src="audio.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
